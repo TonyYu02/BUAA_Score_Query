@@ -99,7 +99,7 @@ if  __name__ == "__main__":
                 exit()
 
             if grade_list == []:
-                break
+                continue
         else:
             print("未找到成绩数据列表。")
             exit()
